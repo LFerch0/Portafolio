@@ -1,717 +1,1302 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luis Fernando Marin — Developer</title>
-  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Press+Start+2P&display=swap" rel="stylesheet">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐙</text></svg>">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luis Fernando Marín — Cloud &amp; DevOps · AWS</title>
+    <meta
+      name="description"
+      content="Luis Fernando Marín Gaviria — Cloud & DevOps (AWS) from Medellín, Colombia. Security automation on AWS with Terraform, Python and GitHub Actions. AWS Certified Cloud Practitioner and AI Practitioner."
+    />
+    <meta name="author" content="Luis Fernando Marín Gaviria" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Luis Fernando Marín — Cloud & DevOps · AWS"
+    />
+    <meta
+      property="og:description"
+      content="Security automation on AWS with Terraform, Python and GitHub Actions. Featured project: Centinela."
+    />
+    <meta property="og:url" content="https://lferch0.github.io/Portafolio/" />
+    <meta name="theme-color" content="#000828" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐙</text></svg>"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <button
+      class="mobile-nav-toggle"
+      id="mobileNavToggle"
+      aria-controls="sidebarMobile"
+      aria-expanded="false"
+    >
+      ☰ MENU
+    </button>
 
-<div class="sidebar-mobile" id="sidebarMobile">
-  <button class="sidebar-mobile-close" id="sidebarMobileClose">×</button>
-  <aside class="sidebar sidebar-left">
-    <div class="sidebar-section">
-      <div class="desktop-icons">
-        <div class="desktop-icon" data-target="about">
-          <span class="icon">👤</span>
-          <span class="label" data-i18n="nav.profile">My Profile</span>
-        </div>
-        <div class="desktop-icon" data-target="skills">
-          <span class="icon">⚡</span>
-          <span class="label">Skills</span>
-        </div>
-        <div class="desktop-icon" data-target="experience">
-          <span class="icon">💼</span>
-          <span class="label" data-i18n="nav.experience">Experience</span>
-        </div>
-        <div class="desktop-icon" data-target="projects">
-          <span class="icon">📁</span>
-          <span class="label" data-i18n="nav.projects">Projects</span>
-        </div>
-        <div class="desktop-icon" data-target="contact">
-          <span class="icon">📧</span>
-          <span class="label" data-i18n="nav.contact">Contact</span>
-        </div>
-        <div class="desktop-icon" data-url="https://github.com/LFerch0" target="_blank">
-          <span class="icon">🐙</span>
-          <span class="label">GitHub</span>
-        </div>
-      </div>
-    </div>
-  </aside>
-    <aside class="sidebar sidebar-right">
-      <div class="sidebar-section trash-pixel-mobile" id="trashPixelMobile">
-        <div class="trash-pixel-body">
-          <div class="trash-pixel-icon">
-            <div class="trash-css-can">
-              <div class="trash-css-lid">
-                <div class="trash-css-handle"></div>
-              </div>
-              <div class="trash-css-body">
-                <div class="trash-css-lines">
-                  <span></span><span></span><span></span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="trash-pixel-label">Recycle Bin</div>
-          <div class="trash-pixel-info">
-            <div class="trash-pixel-row"><span data-i18n="trash.contains">Contains</span><span data-i18n="trash.files">3 files</span></div>
-            <div class="trash-pixel-row"><span data-i18n="trash.weight">Total weight</span><span>12.2 KB</span></div>
-          </div>
-          <div class="trash-pixel-action" data-i18n="trash.empty">[ empty trash ]</div>
-        </div>
-      </div>
-      <div class="sticky-note">
-      <div class="sticky-quote" id="stickyQuote">"First solve the problem. Then write the code."</div>
-      <div class="sticky-author" id="stickyAuthor">— Kent Beck</div>
-    </div>
-    <div class="sidebar-section process-list">
-      <div class="sidebar-section-title"><span data-i18n="sidebar.processes">PROCESSES</span></div>
-      <div class="process-content">
-        <div class="process-item">
-          <div class="process-name"><span>chrome.exe</span><span>89%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 89%"></div></div>
-        </div>
-        <div class="process-item">
-          <div class="process-name"><span>node.exe</span><span>67%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 67%"></div></div>
-        </div>
-        <div class="process-item">
-          <div class="process-name"><span>code.exe</span><span>41%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 41%"></div></div>
-        </div>
-      </div>
-    </div>
-  </aside>
-</div>
-
-<div class="desktop-container">
-
-  <aside class="sidebar sidebar-left">
-    <div class="sidebar-section">
-      <div class="desktop-icons">
-        <div class="desktop-icon" data-target="about">
-          <span class="icon">👤</span>
-          <span class="label" data-i18n="nav.profile">My Profile</span>
-        </div>
-        <div class="desktop-icon" data-target="skills">
-          <span class="icon">⚡</span>
-          <span class="label">Skills</span>
-        </div>
-        <div class="desktop-icon" data-target="experience">
-          <span class="icon">💼</span>
-          <span class="label" data-i18n="nav.experience">Experience</span>
-        </div>
-        <div class="desktop-icon" data-target="projects">
-          <span class="icon">📁</span>
-          <span class="label" data-i18n="nav.projects">Projects</span>
-        </div>
-        <div class="desktop-icon" data-target="contact">
-          <span class="icon">📧</span>
-          <span class="label" data-i18n="nav.contact">Contact</span>
-        </div>
-        <div class="desktop-icon" data-url="https://github.com/LFerch0" target="_blank">
-          <span class="icon">🐙</span>
-          <span class="label">GitHub</span>
-        </div>
-      </div>
-    </div>
-    <div class="sidebar-section system-info">
-      <div class="sidebar-section-title"><span>SYS INFO</span><span>_</span></div>
-      <div class="system-info-content">
-        <div class="sys-row"><span>OS:</span><span id="osDisplay">Arch Linux (btw)</span></div>
-        <div class="sys-row"><span>Editor:</span><span>VS Code</span></div>
-        <div class="sys-row"><span data-i18n="sys.coffee">Coffee:</span>
-          <span class="coffee-dots"><span class="filled">●</span><span class="filled">●</span><span class="filled">●</span><span class="empty">○</span><span class="empty">○</span></span>
-        </div>
-        <div class="sys-row"><span>Bugs:</span><span>10^7</span></div>
-        <div class="sys-row"><span>Karma Reddit:</span><span>+512</span></div>
-      </div>
-    </div>
-    <div class="sidebar-section clock-widget">
-      <div class="clock-time" id="clockTime">00:00:00</div>
-      <div class="clock-date" id="clockDate">Loading...</div>
-    </div>
-  </aside>
-
-  <main class="main-content page-frame">
-    <header class="top-bar">
-      <span class="tb-title">★ luisfernando — developer homepage ★</span>
-      <div class="tb-btns">
-        <div class="tb-btn">_</div>
-        <div class="tb-btn">□</div>
-        <div class="tb-btn">×</div>
-      </div>
-    </header>
-    <div class="main-window">
-
-      <div class="banner">
-        <div class="lang-toggle" id="langToggle">
-          <span class="lang-label" data-lang="en">EN</span>
-          <label class="lang-switch">
-            <input type="checkbox" id="langSwitch">
-            <span class="lang-slider"></span>
-          </label>
-          <span class="lang-label" data-lang="es">ES</span>
-        </div>
-        <div class="banner-name">LUIS FERNANDO</div>
-        <div class="banner-sub" data-i18n="banner.sub">computer engineering student · medellín, colombia</div>
-        <div class="badges">
-          <span class="badge badge-gold" data-i18n="banner.openToWork">Open to work</span>
-          <span class="badge badge-teal">Python</span>
-          <span class="badge badge-pink">FastAPI</span>
-          <span class="badge badge-gold">React</span>
-          <span class="badge badge-teal">Docker</span>
-        </div>
-        <a href="CV-English.pdf" class="cv-btn-banner" id="cvLinkBanner" data-i18n="banner.cvBtn">📄 VIEW CV</a>
-      </div>
-
-      <div class="construction">
-        <span class="sign">!! NOTE !!</span>
-        <span data-i18n="construction.text">Portfolio constantly being updated — new project coming soon</span>
-      </div>
-
-      <section id="about">
-        <div class="sec-head">ABOUT_ME.TXT</div>
-        <div class="sec-body">
-          <div class="about-text" data-i18n-html="about.text">
-            I'm a Computer Engineering student with +2 years working independently on web projects. I like <span class="t">clean code</span>, simple interfaces and solving real problems. I split my time between university and real clients.
-          </div>
-          <div class="about-table">
-            <div class="at-key" data-i18n="about.name">name</div><div class="at-val">Luis Fernando Marin Gaviria</div>
-            <div class="at-key" data-i18n="about.location">location</div><div class="at-val">Medellín 🇨🇴</div>
-            <div class="at-key" data-i18n="about.role">role</div><div class="at-val">Frontend Developer</div>
-            <div class="at-key" data-i18n="about.status">status</div><div class="at-val available" data-i18n="about.available">● available for projects</div>
-            <div class="at-key">email</div><div class="at-val"><a href="mailto:luisgaviria0329@gmail.com">luisgaviria0329@gmail.com</a></div>
-            <div class="at-key">github</div><div class="at-val"><a href="https://github.com/LFerch0">github.com/LFerch0</a></div>
+    <!-- ============ MOBILE MENU ============ -->
+    <div class="sidebar-mobile" id="sidebarMobile">
+      <button
+        class="sidebar-mobile-close"
+        id="sidebarMobileClose"
+        aria-label="Close menu"
+      >
+        ×
+      </button>
+      <nav class="sidebar sidebar-left" aria-label="Mobile navigation">
+        <div class="sidebar-section">
+          <div class="desktop-icons">
+            <a class="desktop-icon" href="#about"
+              ><span class="icon">👤</span
+              ><span class="label" data-i18n="nav.profile">My Profile</span></a
+            >
+            <a class="desktop-icon" href="#skills"
+              ><span class="icon">⚡</span><span class="label">Skills</span></a
+            >
+            <a class="desktop-icon" href="#certs"
+              ><span class="icon">🏅</span
+              ><span class="label" data-i18n="nav.certs">Certs</span></a
+            >
+            <a class="desktop-icon" href="#projects"
+              ><span class="icon">📁</span
+              ><span class="label" data-i18n="nav.projects">Projects</span></a
+            >
+            <a class="desktop-icon" href="#experience"
+              ><span class="icon">💼</span
+              ><span class="label" data-i18n="nav.experience"
+                >Experience</span
+              ></a
+            >
+            <a class="desktop-icon" href="#contact"
+              ><span class="icon">📧</span
+              ><span class="label" data-i18n="nav.contact">Contact</span></a
+            >
+            <a
+              class="desktop-icon"
+              href="https://github.com/LFerch0"
+              target="_blank"
+              rel="noopener"
+              ><span class="icon">🐙</span><span class="label">GitHub</span></a
+            >
+            <a
+              class="desktop-icon cv-link cv-download"
+              href="Luis_Fernando_Marin_CV_English.pdf"
+              download="Luis_Fernando_Marin_CV_English.pdf"
+              ><span class="icon">💾</span><span class="label">CV.PDF</span></a
+            >
           </div>
         </div>
-      </section>
+      </nav>
+    </div>
 
-      <div class="pixel-div"></div>
-
-      <section id="skills">
-        <div class="sec-head" data-i18n="skills.head">TECHNOLOGIES</div>
-        <div class="sec-body">
-          <div class="win95-window">
-            <div class="win95-titlebar">
-              <span data-i18n="skills.titlebar">⚙️ Technologies</span>
-              <div class="win95-btns"><span>—</span><span>□</span><span>×</span></div>
+    <div class="desktop-container">
+      <!-- ============ LEFT SIDEBAR ============ -->
+      <aside class="sidebar sidebar-left">
+        <nav class="sidebar-section" aria-label="Main navigation">
+          <div class="desktop-icons">
+            <a class="desktop-icon" href="#about"
+              ><span class="icon">👤</span
+              ><span class="label" data-i18n="nav.profile">My Profile</span></a
+            >
+            <a class="desktop-icon" href="#skills"
+              ><span class="icon">⚡</span><span class="label">Skills</span></a
+            >
+            <a class="desktop-icon" href="#certs"
+              ><span class="icon">🏅</span
+              ><span class="label" data-i18n="nav.certs">Certs</span></a
+            >
+            <a class="desktop-icon" href="#projects"
+              ><span class="icon">📁</span
+              ><span class="label" data-i18n="nav.projects">Projects</span></a
+            >
+            <a class="desktop-icon" href="#experience"
+              ><span class="icon">💼</span
+              ><span class="label" data-i18n="nav.experience"
+                >Experience</span
+              ></a
+            >
+            <a class="desktop-icon" href="#contact"
+              ><span class="icon">📧</span
+              ><span class="label" data-i18n="nav.contact">Contact</span></a
+            >
+            <a
+              class="desktop-icon"
+              href="https://github.com/LFerch0"
+              target="_blank"
+              rel="noopener"
+              ><span class="icon">🐙</span><span class="label">GitHub</span></a
+            >
+          </div>
+        </nav>
+        <div class="sidebar-section system-info">
+          <div class="sidebar-section-title">
+            <span>SYS INFO</span><span>_</span>
+          </div>
+          <div class="system-info-content">
+            <div class="sys-row"><span>Cloud:</span><span>AWS</span></div>
+            <div class="sys-row">
+              <span>Region:</span><span>us-east-1</span>
             </div>
-            <div class="win95-menu">
-              <span data-i18n="skills.menuFile">File</span><span data-i18n="skills.menuEdit">Edit</span><span data-i18n="skills.menuView">View</span><span data-i18n="skills.menuHelp">Help</span>
+            <div class="sys-row"><span>IaC:</span><span>Terraform</span></div>
+            <div class="sys-row"><span>Shell:</span><span>bash</span></div>
+            <div class="sys-row">
+              <span data-i18n="sys.certs">Certs:</span><span>2× AWS</span>
             </div>
-            <div class="win95-soft-list">
-              <div class="soft-row">
-                <span class="soft-icon">🐍</span>
-                <span class="soft-name">Python.exe</span>
-                <span class="soft-status installed" data-i18n="skills.running">● Running</span>
-                <span class="soft-freq" data-i18n="skills.lastToday">Last used: today</span>
-              </div>
-              <div class="soft-row">
-                <span class="soft-icon">⚡</span>
-                <span class="soft-name">FastAPI.dll</span>
-                <span class="soft-status installed" data-i18n="skills.running">● Running</span>
-                <span class="soft-freq" data-i18n="skills.lastToday">Last used: today</span>
-              </div>
-              <div class="soft-row">
-                <span class="soft-icon">⚛️</span>
-                <span class="soft-name">React.exe</span>
-                <span class="soft-status installed" data-i18n="skills.running">● Running</span>
-                <span class="soft-freq" data-i18n="skills.lastToday">Last used: today</span>
-              </div>
-              <div class="soft-row">
-                <span class="soft-icon">🎯</span>
-                <span class="soft-name">Django.bin</span>
-                <span class="soft-status installed" data-i18n="skills.installed">● Installed</span>
-                <span class="soft-freq" data-i18n="skills.lastWeek">Last used: this week</span>
-              </div>
-              <div class="soft-row">
-                <span class="soft-icon">🗄️</span>
-                <span class="soft-name">PostgreSQL.dll</span>
-                <span class="soft-status installed" data-i18n="skills.running">● Running</span>
-                <span class="soft-freq" data-i18n="skills.lastToday">Last used: today</span>
-              </div>
-              <div class="soft-row">
-                <span class="soft-icon">🐳</span>
-                <span class="soft-name">Docker.exe</span>
-                <span class="soft-status installed" data-i18n="skills.installed">● Installed</span>
-                <span class="soft-freq" data-i18n="skills.lastWeek">Last used: this week</span>
-              </div>
-              <div class="soft-row">
-                <span class="soft-icon">🔵</span>
-                <span class="soft-name">MySQL.dll</span>
-                <span class="soft-status installed" data-i18n="skills.installed">● Installed</span>
-                <span class="soft-freq" data-i18n="skills.lastYesterday">Last used: yesterday</span>
-              </div>
+            <div class="sys-row">
+              <span data-i18n="sys.browser">Browser:</span
+              ><span id="browserDisplay">?</span>
             </div>
-            <div class="win95-statusbar">
-              <span data-i18n="skills.statusCount">Installed programs: 7</span>
-              <span data-i18n="skills.statusReady">Ready</span>
+            <div class="sys-row">
+              <span data-i18n="sys.coffee">Coffee:</span>
+              <span class="coffee-dots" aria-label="3/5"
+                ><span class="filled">●</span><span class="filled">●</span
+                ><span class="filled">●</span><span class="empty">○</span
+                ><span class="empty">○</span></span
+              >
             </div>
           </div>
         </div>
-      </section>
+        <div class="sidebar-section clock-widget">
+          <div class="clock-time" id="clockTime">00:00:00</div>
+          <div class="clock-date" id="clockDate">Loading...</div>
+        </div>
+      </aside>
 
-      <div class="pixel-div"></div>
+      <!-- ============ MAIN WINDOW ============ -->
+      <main class="main-content">
+        <header class="top-bar">
+          <span class="tb-title">★ luisfernando — cloud homepage ★</span>
+          <div class="tb-btns" aria-hidden="true">
+            <div class="tb-btn">_</div>
+            <div class="tb-btn">□</div>
+            <div class="tb-btn">×</div>
+          </div>
+        </header>
+        <div class="main-window">
+          <div class="banner">
+            <div class="lang-toggle">
+              <span class="lang-label" data-lang="en">EN</span>
+              <label class="lang-switch">
+                <input
+                  type="checkbox"
+                  id="langSwitch"
+                  aria-label="Español / English"
+                />
+                <span class="lang-slider"></span>
+              </label>
+              <span class="lang-label" data-lang="es">ES</span>
+            </div>
+            <h1 class="banner-name">LUIS FERNANDO MARÍN</h1>
+            <div class="banner-role" data-i18n="banner.role">
+              Cloud &amp; DevOps · AWS
+            </div>
+            <div class="banner-sub" data-i18n="banner.sub">
+              security automation · medellín, colombia
+            </div>
+            <div class="badges">
+              <span class="badge badge-pink" data-i18n="banner.openToWork"
+                >Open to work</span
+              >
+              <span class="badge badge-gold">AWS</span>
+              <span class="badge badge-teal">Terraform</span>
+              <span class="badge badge-gold">Python</span>
+              <span class="badge badge-teal">Linux</span>
+              <span class="badge badge-gold">GitHub Actions</span>
+            </div>
+            <a
+              href="Luis_Fernando_Marin_CV_English.pdf"
+              class="cv-btn-banner cv-link"
+              target="_blank"
+              rel="noopener"
+              data-i18n="banner.cvBtn"
+              >📄 VIEW CV</a
+            >
+          </div>
 
-      <section id="experience">
-        <div class="sec-head">EXPERIENCE.LOG</div>
-        <div class="sec-body">
-          <div class="proj-entries">
-            <div class="proj-entry">
-              <div class="proj-header">
-                <span class="proj-header-title">JOB #001 — FRONTEND DEVELOPER</span>
-                <span class="proj-header-status" data-i18n="exp.completed">● COMPLETED</span>
+          <div class="ticker" aria-label="News">
+            <span class="ticker-label" data-i18n="ticker.label">NEWS</span>
+            <div class="ticker-track">
+              <span class="ticker-text" data-i18n-html="ticker.text"
+                ><span class="new">NEW!</span> Centinela v1.0 released —
+                automated security response on AWS &nbsp;★&nbsp; Now building:
+                legacy app → ECS Fargate migration &nbsp;★&nbsp; Studying for
+                AWS Solutions Architect – Associate &nbsp;★&nbsp; Open to Cloud
+                Engineer, Cloud Support and Cloud Operations roles &nbsp;★&nbsp;
+                Thanks for visiting!</span
+              >
+            </div>
+          </div>
+
+          <div class="construction">
+            <span class="sign" data-i18n="construction.sign"
+              >!! UNDER CONSTRUCTION !!</span
+            >
+            <span data-i18n="construction.text"
+              >Like every good homepage, this one is never finished. Now
+              building: a legacy app migration to ECS Fargate (project
+              #002).</span
+            >
+          </div>
+
+          <!-- ============ ABOUT ============ -->
+          <section id="about">
+            <h2 class="sec-head">ABOUT_ME.TXT</h2>
+            <div class="sec-body">
+              <div class="about-text" data-i18n-html="about.text">
+                I build and automate infrastructure on
+                <span class="t">AWS</span>, with a focus on
+                <span class="h">security and operations</span>. My latest
+                project, <span class="h">Centinela</span>, detects insecure
+                changes in an AWS account and fixes them automatically. Before
+                moving into cloud I worked as a freelance web developer,
+                shipping production apps for real clients — so I know what it
+                means to build something people depend on.
               </div>
-              <div class="proj-body">
-                <div class="proj-desc" data-i18n-html="exp.job1.desc">
-                  Unidental · <strong>May 2025 — September 2025</strong><br>
-                  Developed the frontend for the Unidental web platform using React, building user interfaces, reusable components and interaction flows. Supported the backend by developing specific functions in Django and structuring PostgreSQL queries. Remote team participation, delivering features in weekly iterations.
+              <div class="about-table">
+                <div class="at-key" data-i18n="about.name">name</div>
+                <div class="at-val">Luis Fernando Marín Gaviria</div>
+                <div class="at-key" data-i18n="about.location">location</div>
+                <div class="at-val">Medellín, Colombia 🇨🇴</div>
+                <div class="at-key" data-i18n="about.role">role</div>
+                <div class="at-val" data-i18n="about.roleVal">
+                  Cloud &amp; DevOps · AWS
                 </div>
-                <div class="proj-tags-box">
-                  <span>React</span><span>Django</span><span>PostgreSQL</span>
+                <div class="at-key" data-i18n="about.focus">focus</div>
+                <div class="at-val" data-i18n="about.focusVal">
+                  Security automation, IaC, CI/CD
+                </div>
+                <div class="at-key" data-i18n="about.studies">studies</div>
+                <div class="at-val" data-i18n="about.studiesVal">
+                  Computer Engineering · Universidad Santo Tomás
+                </div>
+                <div class="at-key" data-i18n="about.status">status</div>
+                <div class="at-val available" data-i18n="about.available">
+                  ● open to work · remote or Medellín
                 </div>
               </div>
             </div>
-            <div class="proj-entry">
-              <div class="proj-header">
-                <span class="proj-header-title">JOB #002 — FRONTEND DEVELOPER · SEO SPECIALIST</span>
-                <span class="proj-header-status" data-i18n="exp.completed">● COMPLETED</span>
+          </section>
+
+          <div class="pixel-div"></div>
+
+          <!-- ============ SKILLS ============ -->
+          <section id="skills">
+            <h2 class="sec-head" data-i18n="skills.head">TECHNOLOGIES</h2>
+            <div class="sec-body">
+              <div class="win95-window">
+                <div class="win95-titlebar">
+                  <span data-i18n="skills.titlebar">⚙️ Installed Programs</span>
+                  <div class="win95-btns" aria-hidden="true">
+                    <span>—</span><span>□</span><span>×</span>
+                  </div>
+                </div>
+                <div class="win95-menu" aria-hidden="true">
+                  <span data-i18n="skills.menuFile">File</span
+                  ><span data-i18n="skills.menuEdit">Edit</span
+                  ><span data-i18n="skills.menuView">View</span
+                  ><span data-i18n="skills.menuHelp">Help</span>
+                </div>
+                <div class="win95-soft-list">
+                  <div class="soft-row">
+                    <span class="soft-icon">☁️</span
+                    ><span class="soft-name">AWS.exe</span>
+                    <span class="soft-status" data-i18n="skills.running"
+                      >● Running</span
+                    >
+                    <span class="soft-freq"
+                      >Lambda · EventBridge · CloudTrail · IAM · S3 · DynamoDB ·
+                      SNS</span
+                    >
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">🏗️</span
+                    ><span class="soft-name">Terraform.exe</span>
+                    <span class="soft-status" data-i18n="skills.running"
+                      >● Running</span
+                    >
+                    <span class="soft-freq" data-i18n="skills.tf"
+                      >IaC · remote state in S3</span
+                    >
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">🔁</span
+                    ><span class="soft-name">GitHubActions.yml</span>
+                    <span class="soft-status" data-i18n="skills.running"
+                      >● Running</span
+                    >
+                    <span class="soft-freq" data-i18n="skills.gha"
+                      >CI/CD · OIDC · manual approval</span
+                    >
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">🐍</span
+                    ><span class="soft-name">Python.exe</span>
+                    <span class="soft-status" data-i18n="skills.running"
+                      >● Running</span
+                    >
+                    <span class="soft-freq">Lambda · FastAPI · Django</span>
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">🐧</span
+                    ><span class="soft-name">Linux + bash.sh</span>
+                    <span class="soft-status" data-i18n="skills.running"
+                      >● Running</span
+                    >
+                    <span class="soft-freq" data-i18n="skills.linux"
+                      >scripting · troubleshooting</span
+                    >
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">🐳</span
+                    ><span class="soft-name">Docker.exe</span>
+                    <span
+                      class="soft-status installed"
+                      data-i18n="skills.installed"
+                      >● Installed</span
+                    >
+                    <span class="soft-freq">containers · compose</span>
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">🗄️</span
+                    ><span class="soft-name">PostgreSQL.dll</span>
+                    <span
+                      class="soft-status installed"
+                      data-i18n="skills.installed"
+                      >● Installed</span
+                    >
+                    <span class="soft-freq">PostgreSQL · MySQL</span>
+                  </div>
+                  <div class="soft-row">
+                    <span class="soft-icon">⚛️</span
+                    ><span class="soft-name">React.exe</span>
+                    <span
+                      class="soft-status installed"
+                      data-i18n="skills.installed"
+                      >● Installed</span
+                    >
+                    <span class="soft-freq"
+                      >React · JavaScript · HTML · CSS · SEO</span
+                    >
+                  </div>
+                </div>
+                <div class="win95-statusbar">
+                  <span data-i18n="skills.statusCount"
+                    >8 program(s) installed</span
+                  >
+                  <span data-i18n="skills.statusReady">Ready</span>
+                </div>
               </div>
-              <div class="proj-body">
-                <div class="proj-desc" data-i18n-html="exp.job2.desc">
-                  CAMER · <strong>February 2026 — May 2026</strong><br>
-                  Redesigned and optimized the CAMER website focused on SEO positioning. Implemented semantic HTML structure, meta tags, structured data (schema.org) and Google tools configuration. Made performance, accessibility and responsive design adjustments that directly impacted the site's search engine visibility.
+            </div>
+          </section>
+
+          <div class="pixel-div"></div>
+
+          <!-- ============ CERTIFICATIONS ============ -->
+          <section id="certs">
+            <h2 class="sec-head" data-i18n="certs.head">CERTS.DAT</h2>
+            <div class="sec-body">
+              <div class="cert-list">
+                <div class="cert">
+                  <span class="cert-icon">🏅</span>
+                  <div class="cert-info">
+                    <div class="cert-name">
+                      AWS Certified Cloud Practitioner
+                    </div>
+                    <div class="cert-issuer">Amazon Web Services</div>
+                  </div>
+                  <!-- TODO: replace with your Credly badge URL -->
+                  <a
+                    class="cert-status done"
+                    href="https://www.credly.com/users/TU_USUARIO"
+                    target="_blank"
+                    rel="noopener"
+                    data-i18n="certs.verify"
+                    >✔ VERIFY</a
+                  >
                 </div>
-                <div class="proj-tags-box">
-                  <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google Search Console</span><span>Google Analytics</span><span>PageSpeed Insights</span>
+                <div class="cert">
+                  <span class="cert-icon">🏅</span>
+                  <div class="cert-info">
+                    <div class="cert-name">AWS Certified AI Practitioner</div>
+                    <div class="cert-issuer">Amazon Web Services</div>
+                  </div>
+                  <!-- TODO: replace with your Credly badge URL -->
+                  <a
+                    class="cert-status done"
+                    href="https://www.credly.com/users/TU_USUARIO"
+                    target="_blank"
+                    rel="noopener"
+                    data-i18n="certs.verify"
+                    >✔ VERIFY</a
+                  >
                 </div>
+                <div class="cert">
+                  <span class="cert-icon">⏳</span>
+                  <div class="cert-info">
+                    <div class="cert-name">
+                      AWS Certified Solutions Architect – Associate
+                    </div>
+                    <div class="cert-issuer">Amazon Web Services</div>
+                  </div>
+                  <span class="cert-status progress" data-i18n="certs.progress"
+                    >LOADING...</span
+                  >
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="pixel-div"></div>
+
+          <!-- ============ PROJECTS ============ -->
+          <section id="projects">
+            <h2 class="sec-head" data-i18n="projects.head">PROJECTS/</h2>
+            <div class="sec-body">
+              <div class="proj-entries">
+                <!-- Featured: Centinela -->
+                <article class="proj-entry featured">
+                  <div class="proj-header">
+                    <span class="proj-header-title"
+                      >★ PROJECT #001 — CENTINELA</span
+                    >
+                    <span class="proj-header-status" data-i18n="proj.featured"
+                      >● FEATURED</span
+                    >
+                  </div>
+                  <div class="proj-body">
+                    <div class="proj-desc">
+                      <div data-i18n-html="proj.p1.desc">
+                        <strong
+                          >Automated detection and response for insecure changes
+                          in an AWS account.</strong
+                        >
+                        When someone opens SSH to the internet, makes a bucket
+                        public or stops CloudTrail, Centinela fixes it
+                        automatically, opens a ticket and sends an alert.
+                        <ul>
+                          <li>100% Terraform, with remote state in S3.</li>
+                          <li>
+                            CI/CD with GitHub Actions and OIDC: no long-lived
+                            AWS keys, manual approval before every apply.
+                          </li>
+                          <li>
+                            Attack simulator in Bash to test the whole flow end
+                            to end.
+                          </li>
+                        </ul>
+                      </div>
+                      <pre
+                        class="pipeline"
+                        aria-label="Architecture"
+                      >CloudTrail ──▶ EventBridge ──▶ Lambda (Python)
+                                 ├──▶ <span class="c">auto-fix</span>
+                                 ├──▶ <span class="c">DynamoDB ticket</span>
+                                 └──▶ <span class="c">SNS alert</span></pre>
+                    </div>
+                    <div class="proj-tags-box">
+                      <span>AWS</span><span>Terraform</span><span>Python</span
+                      ><span>Lambda</span><span>EventBridge</span
+                      ><span>DynamoDB</span><span>GitHub Actions</span>
+                    </div>
+                  </div>
+                  <div class="demo-frame">
+                    <div class="win95-titlebar">
+                      <span>▶ demo.gif</span>
+                      <div class="win95-btns" aria-hidden="true">
+                        <span>—</span><span>□</span><span>×</span>
+                      </div>
+                    </div>
+                    <img
+                      src="https://github.com/LFerch0/centinela-aws/raw/main/docs/demo.gif"
+                      alt="Centinela demo: four simulated attacks detected and remediated"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="proj-footer">
+                    <a
+                      href="https://github.com/LFerch0/centinela-aws"
+                      class="proj-link"
+                      target="_blank"
+                      rel="noopener"
+                      >github</a
+                    >
+                  </div>
+                </article>
+
+                <article class="proj-entry wip">
+                  <div class="proj-header">
+                    <span class="proj-header-title"
+                      >PROJECT #002 — LEGACY APP → AWS MIGRATION</span
+                    >
+                    <span
+                      class="proj-header-status wip-status"
+                      data-i18n="proj.wip"
+                      >🚧 UNDER CONSTRUCTION</span
+                    >
+                  </div>
+                  <div class="proj-body">
+                    <div class="proj-desc" data-i18n-html="proj.p2.desc">
+                      <strong
+                        >Taking a legacy-style app from a single server to a
+                        modern AWS architecture</strong
+                      >, documented step by step like a consulting migration.
+                      <ul class="roadmap">
+                        <li>
+                          Baseline: Python API and database on a single EC2
+                          instance.
+                        </li>
+                        <li>
+                          Network: custom VPC in Terraform, public and private
+                          subnets across two availability zones.
+                        </li>
+                        <li>
+                          Containers: Docker image in ECR, running on ECS
+                          Fargate behind an Application Load Balancer.
+                        </li>
+                        <li>
+                          High availability: auto scaling, health checks,
+                          private database and failure tests.
+                        </li>
+                        <li>
+                          CI/CD: GitHub Actions with OIDC, zero-downtime
+                          deployments.
+                        </li>
+                        <li>
+                          Observability: CloudWatch dashboard and alarms, with
+                          Centinela guarding the new stack.
+                        </li>
+                        <li>
+                          Migration report: before and after, design decisions,
+                          cost comparison and runbook.
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="proj-tags-box">
+                      <span>Terraform</span><span>VPC</span><span>Docker</span
+                      ><span>ECR</span><span>ECS Fargate</span><span>ALB</span
+                      ><span>CloudWatch</span><span>GitHub Actions</span>
+                    </div>
+                  </div>
+                  <div class="proj-footer">
+                    <span class="proj-note" data-i18n="proj.wipNote"
+                      >⏳ Work in progress — repository coming soon.</span
+                    >
+                  </div>
+                </article>
+
+                <article class="proj-entry">
+                  <div class="proj-header">
+                    <span class="proj-header-title"
+                      >PROJECT #003 — STORMLIGHT ARCHIVE API</span
+                    >
+                    <span
+                      class="proj-header-status static"
+                      data-i18n="proj.archived"
+                      >● ARCHIVED</span
+                    >
+                  </div>
+                  <div class="proj-body">
+                    <div class="proj-desc" data-i18n-html="proj.p3.desc">
+                      REST API with structured data from Brandon Sanderson's
+                      <em>The Stormlight Archive</em>: characters, places, books
+                      and canon relationships served as JSON. Built to practice
+                      REST design and relational data modeling.
+                    </div>
+                    <div class="proj-tags-box">
+                      <span>Django</span><span>DRF</span><span>PostgreSQL</span>
+                    </div>
+                  </div>
+                  <div class="proj-footer">
+                    <a
+                      href="https://github.com/LFerch0/stormlight-archive-api"
+                      class="proj-link"
+                      target="_blank"
+                      rel="noopener"
+                      >github</a
+                    >
+                  </div>
+                </article>
+
+                <article class="proj-entry">
+                  <div class="proj-header">
+                    <span class="proj-header-title"
+                      >PROJECT #004 — BOOKFLOW</span
+                    >
+                    <span
+                      class="proj-header-status static"
+                      data-i18n="proj.archived"
+                      >● ARCHIVED</span
+                    >
+                  </div>
+                  <div class="proj-body">
+                    <div class="proj-desc" data-i18n-html="proj.p4.desc">
+                      Web app to manage and prioritize reading lists. Imports
+                      to-read lists from Goodreads or adds books manually, and
+                      uses pairwise comparisons to find the best reading order
+                      for each user.
+                    </div>
+                    <div class="proj-tags-box">
+                      <span>React</span><span>JavaScript</span><span>CSS</span
+                      ><span>LocalStorage</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <div class="pixel-div"></div>
+
+          <!-- ============ EXPERIENCE ============ -->
+          <section id="experience">
+            <h2 class="sec-head">EXPERIENCE.LOG</h2>
+            <div class="sec-body">
+              <div class="proj-entries">
+                <article class="proj-entry">
+                  <div class="proj-header">
+                    <span class="proj-header-title"
+                      >FRONTEND DEVELOPER · SEO — CAMER</span
+                    >
+                    <span
+                      class="proj-header-status static"
+                      data-i18n="exp.completed"
+                      >● COMPLETED</span
+                    >
+                  </div>
+                  <div class="proj-body">
+                    <div class="proj-desc" data-i18n-html="exp.job2.desc">
+                      <strong>Feb 2026 — May 2026</strong> · Remote · B2B
+                      services
+                      <ul>
+                        <li>
+                          Rebuilt the corporate website frontend with semantic
+                          HTML, modular CSS and vanilla JavaScript.
+                        </li>
+                        <li>
+                          Implemented technical SEO: meta tags, schema.org
+                          structured data, Google Search Console and Google
+                          Analytics.
+                        </li>
+                        <li>
+                          Cut initial load time after PageSpeed Insights audits
+                          through asset optimization and lazy loading.
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="proj-tags-box">
+                      <span>HTML</span><span>CSS</span><span>JavaScript</span
+                      ><span>SEO</span><span>PageSpeed</span>
+                    </div>
+                  </div>
+                  <div class="proj-footer">
+                    <a
+                      href="https://diegocadenaingenieria.com/"
+                      class="proj-link"
+                      target="_blank"
+                      rel="noopener"
+                      data-i18n="exp.site"
+                      >live site</a
+                    >
+                    <a
+                      href="https://github.com/JuanPabloAnteSuarez03/Camer"
+                      class="proj-link"
+                      target="_blank"
+                      rel="noopener"
+                      >github</a
+                    >
+                  </div>
+                </article>
+                <article class="proj-entry">
+                  <div class="proj-header">
+                    <span class="proj-header-title"
+                      >FRONTEND DEVELOPER — UNIDENTAL</span
+                    >
+                    <span
+                      class="proj-header-status static"
+                      data-i18n="exp.completed"
+                      >● COMPLETED</span
+                    >
+                  </div>
+                  <div class="proj-body">
+                    <div class="proj-desc" data-i18n-html="exp.job1.desc">
+                      <strong>May 2025 — Sep 2025</strong> · Remote · Healthcare
+                      <ul>
+                        <li>
+                          Built the clinic platform's React frontend from
+                          scratch, for patients and administrative staff.
+                        </li>
+                        <li>
+                          Created a reusable component system so new clinical
+                          features didn't require rewriting the UI.
+                        </li>
+                        <li>
+                          Developed Django backend functions and PostgreSQL
+                          queries for patient records and scheduling.
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="proj-tags-box">
+                      <span>React</span><span>Django</span
+                      ><span>PostgreSQL</span>
+                    </div>
+                  </div>
+                  <div class="proj-footer">
+                    <a
+                      href="https://github.com/JuanPabloAnteSuarez03/unidental-frontend"
+                      class="proj-link"
+                      target="_blank"
+                      rel="noopener"
+                      >github</a
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <div class="pixel-div"></div>
+
+          <!-- ============ CONTACT ============ -->
+          <section id="contact">
+            <h2 class="sec-head">CONTACT.HTM</h2>
+            <div class="sec-body">
+              <div class="contact-box">
+                <h3 data-i18n="contact.title">★ let's talk! ★</h3>
+                <div class="contact-links">
+                  <a href="mailto:luisgaviria0329@gmail.com" class="c-link"
+                    >✉ email</a
+                  >
+                  <a
+                    href="https://www.linkedin.com/in/luis-fernando-marin/"
+                    class="c-link"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn</a
+                  >
+                  <a
+                    href="https://github.com/LFerch0"
+                    class="c-link"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                  >
+                  <a
+                    href="Luis_Fernando_Marin_CV_English.pdf"
+                    class="c-link cv-link cv-download"
+                    download="Luis_Fernando_Marin_CV_English.pdf"
+                    data-i18n="contact.cvBtn"
+                    >↓ download cv</a
+                  >
+                </div>
+                <div class="contact-note" data-i18n="contact.response">
+                  I reply within 24h · Open to full-time roles
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- ============ RIGHT SIDEBAR ============ -->
+      <aside class="sidebar sidebar-right">
+        <div class="sidebar-section floppy">
+          <div class="sidebar-section-title">
+            <span data-i18n="floppy.title">DRIVE A:</span>
+          </div>
+          <div class="floppy-body">
+            <div class="floppy-icon" aria-hidden="true">💾</div>
+            <div class="floppy-label">CV.PDF</div>
+            <div class="floppy-info">
+              <div class="floppy-row">
+                <span data-i18n="floppy.size">Size</span
+                ><span data-i18n="floppy.sizeVal">1 page</span>
+              </div>
+              <div class="floppy-row">
+                <span data-i18n="floppy.lang">Language</span
+                ><span id="floppyLang">EN</span>
+              </div>
+            </div>
+            <a
+              class="floppy-action cv-link cv-download"
+              href="Luis_Fernando_Marin_CV_English.pdf"
+              download="Luis_Fernando_Marin_CV_English.pdf"
+              data-i18n="floppy.action"
+              >[ download cv ]</a
+            >
+          </div>
+        </div>
+        <div class="sticky-note">
+          <div class="sticky-quote" id="stickyQuote">
+            "Everything fails, all the time."
+          </div>
+          <div class="sticky-author" id="stickyAuthor">— Werner Vogels</div>
+        </div>
+        <div class="sidebar-section process-list">
+          <div class="sidebar-section-title">
+            <span>TASK MGR</span><span>_</span>
+          </div>
+          <div class="process-content">
+            <div class="process-item">
+              <div class="process-name">
+                <span>terraform.exe</span><span>87%</span>
+              </div>
+              <div class="process-bar">
+                <div class="process-bar-fill" style="width: 87%"></div>
+              </div>
+            </div>
+            <div class="process-item">
+              <div class="process-name">
+                <span>saa-c03.study</span><span>64%</span>
+              </div>
+              <div class="process-bar">
+                <div class="process-bar-fill" style="width: 64%"></div>
+              </div>
+            </div>
+            <div class="process-item">
+              <div class="process-name">
+                <span>python.exe</span><span>52%</span>
+              </div>
+              <div class="process-bar">
+                <div class="process-bar-fill" style="width: 52%"></div>
+              </div>
+            </div>
+            <div class="process-item">
+              <div class="process-name">
+                <span>coffee.exe</span><span>99%</span>
+              </div>
+              <div class="process-bar">
+                <div class="process-bar-fill" style="width: 99%"></div>
               </div>
             </div>
           </div>
         </div>
-      </section>
-
-      <div class="pixel-div"></div>
-
-      <section id="projects">
-        <div class="sec-head">PROJECTS/</div>
-        <div class="sec-body">
-          <div class="proj-entries">
-            <div class="proj-entry">
-              <div class="proj-header">
-                <span class="proj-header-title">PROJECT #001 — TRADE LOGISTICS</span>
-                <span class="proj-header-status">● LIVE</span>
-              </div>
-              <div class="proj-body">
-                <div class="proj-desc" data-i18n-html="proj.p1.desc">
-                  Production platform for managing and digitizing export process documents. Allows scanning physical documents via OCR (Google Cloud Vision) to streamline storage and search. Organizes documents by shipments, controls expiration dates, limits and regulatory requirements in a single centralized system.
-                </div>
-                <div class="proj-tags-box">
-                  <span>React</span><span>Vite</span><span>FastAPI</span><span>Celery</span><span>PostgreSQL</span><span>Docker</span><span>Cloud Vision</span>
-                </div>
-              </div>
-              <div class="proj-footer">
-                <a href="#" class="proj-link">demo</a>
-                <a href="#" class="proj-link">github</a>
-              </div>
-            </div>
-            <div class="proj-entry">
-              <div class="proj-header">
-                <span class="proj-header-title">PROJECT #002 — STORMLIGHT ARCHIVE API</span>
-                <span class="proj-header-status">● ARCHIVED</span>
-              </div>
-              <div class="proj-body">
-                <div class="proj-desc" data-i18n-html="proj.p2.desc">
-                  REST API with structured data from Brandon Sanderson's The Stormlight Archive saga. Exposes endpoints for characters, places, books and canon relationships via JSON serialization. Designed as practice for REST architecture and relational data modeling.
-                </div>
-                <div class="proj-tags-box">
-                  <span>Django</span><span>Django REST Framework</span><span>PostgreSQL</span>
-                </div>
-              </div>
-              <div class="proj-footer">
-                <a href="#" class="proj-link">demo</a>
-                <a href="https://github.com/LFerch0/stormlight-archive-api" class="proj-link">github</a>
-              </div>
-            </div>
-            <div class="proj-entry">
-              <div class="proj-header">
-                <span class="proj-header-title">PROJECT #003 — BOOKFLOW</span>
-                <span class="proj-header-status">● ARCHIVED</span>
-              </div>
-              <div class="proj-body">
-                <div class="proj-desc" data-i18n-html="proj.p3.desc">
-                  Web platform for managing and prioritizing reading lists. Allows importing to-read lists from Goodreads or adding books manually. Includes a pairwise comparison system to determine the optimal reading order based on user preferences.
-                </div>
-                <div class="proj-tags-box">
-                  <span>React</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span>
-                </div>
-              </div>
-              <div class="proj-footer">
-                <a href="#" class="proj-link">demo</a>
-                <a href="#" class="proj-link">github</a>
-              </div>
-            </div>
-          </div>
+        <div class="sidebar-section calendar-widget">
+          <div class="calendar-header" id="calendarMonth"></div>
+          <div class="calendar-grid" id="calendarGrid"></div>
         </div>
-      </section>
-
-      <div class="pixel-div"></div>
-
-      <section id="contact">
-        <div class="sec-head">CONTACT.HTM</div>
-        <div class="sec-body">
-          <div class="contact-box">
-            <h3 data-i18n="contact.title">★ let's talk! ★</h3>
-            <div class="contact-links">
-              <a href="mailto:luisgaviria0329@gmail.com" class="c-link">✉ email</a>
-              <a href="https://www.linkedin.com/in/luis-fernando-mar%C3%ADn-gaviria-446650413/" class="c-link">LinkedIn</a>
-              <a href="https://github.com/LFerch0" class="c-link">GitHub</a>
-              <a href="CV-English.pdf" class="c-link" id="cvLink" data-i18n="contact.cvBtn">↓ download cv</a>
-            </div>
-            <div style="font-size:0.72rem; color:var(--muted)" data-i18n="contact.response">I reply in &lt;24h · Available for full-time</div>
-          </div>
-        </div>
-      </section>
-
+      </aside>
     </div>
-  </main>
 
-  <aside class="sidebar sidebar-right">
-
-    <div class="sidebar-section trash-pixel" id="trashPixelDesktop">
-      <div class="sidebar-section-title"><span>RECYCLE BIN</span></div>
-      <div class="trash-pixel-body">
-        <div class="trash-pixel-icon">
-          <div class="trash-css-can">
-            <div class="trash-css-lid">
-              <div class="trash-css-handle"></div>
-            </div>
-            <div class="trash-css-body">
-              <div class="trash-css-lines">
-                <span></span><span></span><span></span>
-              </div>
-            </div>
-          </div>
+    <!-- ============ FOOTER ============ -->
+    <footer class="page-footer">
+      <div class="footer-inner">
+        <div class="buttons-88" aria-hidden="true">
+          <span class="btn88 b1"><b>AWS</b>CERTIFIED x2</span>
+          <span class="btn88 b2"><b>&gt;_ BASH</b>POWERED</span>
+          <span class="btn88 b3"><b>GITHUB</b>PAGES</span>
+          <span class="btn88 b4"><b>NO</b>COOKIES</span>
         </div>
-        <div class="trash-pixel-label">Recycle Bin</div>
-        <div class="trash-pixel-info">
-          <div class="trash-pixel-row"><span data-i18n="trash.contains">Contains</span><span data-i18n="trash.files">3 files</span></div>
-          <div class="trash-pixel-row"><span data-i18n="trash.weight">Total weight</span><span>12.2 KB</span></div>
-          <div class="trash-pixel-row"><span data-i18n="trash.lastEmpty">Last emptied</span><span data-i18n="trash.daysAgo">2 days ago</span></div>
+        <div class="footer-links">
+          <a href="#about" data-i18n="footer.home">home</a>
+          <a
+            href="Luis_Fernando_Marin_CV_English.pdf"
+            class="cv-link"
+            target="_blank"
+            rel="noopener"
+            >cv</a
+          >
+          <a href="https://github.com/LFerch0" target="_blank" rel="noopener"
+            >github</a
+          >
+          <a
+            href="https://www.linkedin.com/in/luis-fernando-marin/"
+            target="_blank"
+            rel="noopener"
+            >linkedin</a
+          >
         </div>
-        <div class="trash-pixel-action" data-i18n="trash.empty">[ empty trash ]</div>
+        <div class="best-viewed" data-i18n="footer.best">
+          Best viewed at 1024×768 with any browser
+        </div>
+        <div data-i18n="footer.made">
+          © 2026 Luis Fernando Marín · made with ♥ and too much coffee
+        </div>
       </div>
-    </div>
-    <div class="sticky-note">
-      <div class="sticky-quote" id="stickyQuoteRight">"First solve the problem. Then write the code."</div>
-      <div class="sticky-author" id="stickyAuthorRight">— Kent Beck</div>
-    </div>
-    <div class="sidebar-section process-list">
-      <div class="sidebar-section-title"><span>TASK MGR</span><span>_</span></div>
-      <div class="process-content">
-        <div class="process-item">
-          <div class="process-name"><span>chrome.exe</span><span>89%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 89%"></div></div>
-        </div>
-        <div class="process-item">
-          <div class="process-name"><span>node.exe</span><span>67%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 67%"></div></div>
-        </div>
-        <div class="process-item">
-          <div class="process-name"><span>code.exe</span><span>41%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 41%"></div></div>
-        </div>
-        <div class="process-item">
-          <div class="process-name"><span>spotify.exe</span><span>30%</span></div>
-          <div class="process-bar"><div class="process-bar-fill" style="width: 30%"></div></div>
-        </div>
-      </div>
-    </div>
-    <div class="sidebar-section calendar-widget">
-      <div class="calendar-header" id="calendarMonth">MES AÑO</div>
-      <div class="calendar-grid" id="calendarGrid"></div>
-    </div>
-  </aside>
+    </footer>
 
-</div>
+    <script>
+      (function () {
+        const CV_FILES = {
+          en: "Luis_Fernando_Marin_CV.pdf",
+          es: "Luis_Fernando_Marin_Hoja_de_Vida.pdf",
+        };
 
-<footer class="page-footer">
-  <div class="footer-links">
-    <a href="#" data-i18n="footer.home">home</a>
-    <a href="CV-English.pdf">cv</a>
-    <a href="https://github.com/LFerch0">github</a>
-  </div>
-  <span data-i18n="footer.made">© 2026 · made with ♥ and too much coffee</span>
-</footer>
+        const translations = {
+          en: {
+            "nav.profile": "My Profile",
+            "nav.certs": "Certs",
+            "nav.experience": "Experience",
+            "nav.projects": "Projects",
+            "nav.contact": "Contact",
+            "sys.certs": "Certs:",
+            "sys.browser": "Browser:",
+            "sys.coffee": "Coffee:",
+            "banner.role": "Cloud & DevOps · AWS",
+            "banner.sub": "security automation · medellín, colombia",
+            "banner.openToWork": "Open to work",
+            "banner.cvBtn": "📄 VIEW CV",
+            "ticker.label": "NEWS",
+            "ticker.text":
+              '<span class="new">NEW!</span> Centinela v1.0 released — automated security response on AWS &nbsp;★&nbsp; Now building: legacy app → ECS Fargate migration &nbsp;★&nbsp; Studying for AWS Solutions Architect – Associate &nbsp;★&nbsp; Open to Cloud Engineer, Cloud Support and Cloud Operations roles &nbsp;★&nbsp; Thanks for visiting!',
+            "construction.sign": "!! UNDER CONSTRUCTION !!",
+            "construction.text":
+              "Like every good homepage, this one is never finished. Now building: a legacy app migration to ECS Fargate (project #002).",
+            "about.text":
+              'I build and automate infrastructure on <span class="t">AWS</span>, with a focus on <span class="h">security and operations</span>. My latest project, <span class="h">Centinela</span>, detects insecure changes in an AWS account and fixes them automatically. Before moving into cloud I worked as a freelance web developer, shipping production apps for real clients — so I know what it means to build something people depend on.',
+            "about.name": "name",
+            "about.location": "location",
+            "about.role": "role",
+            "about.roleVal": "Cloud & DevOps · AWS",
+            "about.focus": "focus",
+            "about.focusVal": "Security automation, IaC, CI/CD",
+            "about.studies": "studies",
+            "about.studiesVal":
+              "Computer Engineering · Universidad Santo Tomás",
+            "about.status": "status",
+            "about.available": "● open to work · remote or Medellín",
+            "skills.head": "TECHNOLOGIES",
+            "skills.titlebar": "⚙️ Installed Programs",
+            "skills.menuFile": "File",
+            "skills.menuEdit": "Edit",
+            "skills.menuView": "View",
+            "skills.menuHelp": "Help",
+            "skills.running": "● Running",
+            "skills.installed": "● Installed",
+            "skills.tf": "IaC · remote state in S3",
+            "skills.gha": "CI/CD · OIDC · manual approval",
+            "skills.linux": "scripting · troubleshooting",
+            "skills.statusCount": "8 program(s) installed",
+            "skills.statusReady": "Ready",
+            "certs.head": "CERTS.DAT",
+            "certs.verify": "✔ VERIFY",
+            "certs.progress": "LOADING...",
+            "projects.head": "PROJECTS/",
+            "proj.featured": "● FEATURED",
+            "proj.archived": "● ARCHIVED",
+            "proj.p1.desc":
+              "<strong>Automated detection and response for insecure changes in an AWS account.</strong> When someone opens SSH to the internet, makes a bucket public or stops CloudTrail, Centinela fixes it automatically, opens a ticket and sends an alert.<ul><li>100% Terraform, with remote state in S3.</li><li>CI/CD with GitHub Actions and OIDC: no long-lived AWS keys, manual approval before every apply.</li><li>Attack simulator in Bash to test the whole flow end to end.</li></ul>",
+            "proj.p2.desc":
+              '<strong>Taking a legacy-style app from a single server to a modern AWS architecture</strong>, documented step by step like a consulting migration.<ul class="roadmap"><li>Baseline: Python API and database on a single EC2 instance.</li><li>Network: custom VPC in Terraform, public and private subnets across two availability zones.</li><li>Containers: Docker image in ECR, running on ECS Fargate behind an Application Load Balancer.</li><li>High availability: auto scaling, health checks, private database and failure tests.</li><li>CI/CD: GitHub Actions with OIDC, zero-downtime deployments.</li><li>Observability: CloudWatch dashboard and alarms, with Centinela guarding the new stack.</li><li>Migration report: before and after, design decisions, cost comparison and runbook.</li></ul>',
+            "proj.wip": "🚧 UNDER CONSTRUCTION",
+            "proj.wipNote": "⏳ Work in progress — repository coming soon.",
+            "exp.site": "live site",
+            "proj.p3.desc":
+              "REST API with structured data from Brandon Sanderson's <em>The Stormlight Archive</em>: characters, places, books and canon relationships served as JSON. Built to practice REST design and relational data modeling.",
+            "proj.p4.desc":
+              "Web app to manage and prioritize reading lists. Imports to-read lists from Goodreads or adds books manually, and uses pairwise comparisons to find the best reading order for each user.",
+            "exp.completed": "● COMPLETED",
+            "exp.job2.desc":
+              "<strong>Feb 2026 — May 2026</strong> · Remote · B2B services<ul><li>Rebuilt the corporate website frontend with semantic HTML, modular CSS and vanilla JavaScript.</li><li>Implemented technical SEO: meta tags, schema.org structured data, Google Search Console and Google Analytics.</li><li>Cut initial load time after PageSpeed Insights audits through asset optimization and lazy loading.</li></ul>",
+            "exp.job1.desc":
+              "<strong>May 2025 — Sep 2025</strong> · Remote · Healthcare<ul><li>Built the clinic platform's React frontend from scratch, for patients and administrative staff.</li><li>Created a reusable component system so new clinical features didn't require rewriting the UI.</li><li>Developed Django backend functions and PostgreSQL queries for patient records and scheduling.</li></ul>",
+            "contact.title": "★ let's talk! ★",
+            "contact.cvBtn": "↓ download cv",
+            "contact.response": "I reply within 24h · Open to full-time roles",
+            "floppy.title": "DRIVE A:",
+            "floppy.size": "Size",
+            "floppy.sizeVal": "1 page",
+            "floppy.lang": "Language",
+            "floppy.action": "[ download cv ]",
+            "footer.home": "home",
+            "footer.best": "Best viewed at 1024×768 with any browser",
+            "footer.made":
+              "© 2026 Luis Fernando Marín · made with ♥ and too much coffee",
+            "calendar.months": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June",
+              "July",
+              "August",
+              "September",
+              "October",
+              "November",
+              "December",
+            ],
+            "calendar.days": ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"],
+          },
+          es: {
+            "nav.profile": "Mi Perfil",
+            "nav.certs": "Certificados",
+            "nav.experience": "Experiencia",
+            "nav.projects": "Proyectos",
+            "nav.contact": "Contacto",
+            "sys.certs": "Certs:",
+            "sys.browser": "Navegador:",
+            "sys.coffee": "Café:",
+            "banner.role": "Cloud & DevOps · AWS",
+            "banner.sub": "automatización de seguridad · medellín, colombia",
+            "banner.openToWork": "Open to work",
+            "banner.cvBtn": "📄 VER HOJA DE VIDA",
+            "ticker.label": "NOTICIAS",
+            "ticker.text":
+              '<span class="new">¡NUEVO!</span> Centinela v1.0 publicado — respuesta automática a incidentes de seguridad en AWS &nbsp;★&nbsp; En construcción: migración de una aplicación a ECS Fargate &nbsp;★&nbsp; Preparando AWS Solutions Architect – Associate &nbsp;★&nbsp; Disponible para roles de Ingeniero Cloud, Cloud Support y Cloud Operations &nbsp;★&nbsp; ¡Gracias por tu visita!',
+            "construction.sign": "!! EN CONSTRUCCIÓN !!",
+            "construction.text":
+              "Como toda buena página personal, esta nunca está terminada. En construcción: la migración de una aplicación a ECS Fargate (proyecto #002).",
+            "about.text":
+              'Construyo y automatizo infraestructura en <span class="t">AWS</span>, con enfoque en <span class="h">seguridad y operación</span>. Mi proyecto más reciente, <span class="h">Centinela</span>, detecta cambios inseguros en una cuenta de AWS y los corrige automáticamente. Antes de enfocarme en cloud trabajé como desarrollador web independiente, entregando aplicaciones en producción para clientes reales, así que sé lo que significa construir algo de lo que otros dependen.',
+            "about.name": "nombre",
+            "about.location": "ubicación",
+            "about.role": "rol",
+            "about.roleVal": "Cloud & DevOps · AWS",
+            "about.focus": "enfoque",
+            "about.focusVal": "Automatización de seguridad, IaC, CI/CD",
+            "about.studies": "estudios",
+            "about.studiesVal":
+              "Ingeniería Informática · Universidad Santo Tomás",
+            "about.status": "estado",
+            "about.available": "● disponible · remoto o Medellín",
+            "skills.head": "TECNOLOGÍAS",
+            "skills.titlebar": "⚙️ Programas instalados",
+            "skills.menuFile": "Archivo",
+            "skills.menuEdit": "Edición",
+            "skills.menuView": "Ver",
+            "skills.menuHelp": "Ayuda",
+            "skills.running": "● En ejecución",
+            "skills.installed": "● Instalado",
+            "skills.tf": "IaC · estado remoto en S3",
+            "skills.gha": "CI/CD · OIDC · aprobación manual",
+            "skills.linux": "scripting · diagnóstico",
+            "skills.statusCount": "8 programa(s) instalado(s)",
+            "skills.statusReady": "Listo",
+            "certs.head": "CERTIFICADOS.DAT",
+            "certs.verify": "✔ VERIFICAR",
+            "certs.progress": "CARGANDO...",
+            "projects.head": "PROYECTOS/",
+            "proj.featured": "● DESTACADO",
+            "proj.archived": "● ARCHIVADO",
+            "proj.p1.desc":
+              "<strong>Detección y respuesta automática a cambios inseguros en una cuenta de AWS.</strong> Cuando alguien abre SSH a internet, deja un bucket público o detiene CloudTrail, Centinela lo corrige automáticamente, abre un ticket y envía una alerta.<ul><li>100% Terraform, con estado remoto en S3.</li><li>CI/CD con GitHub Actions y OIDC: sin llaves permanentes de AWS y con aprobación manual antes de cada apply.</li><li>Simulador de ataques en Bash para probar todo el flujo de punta a punta.</li></ul>",
+            "proj.p2.desc":
+              '<strong>Llevar una aplicación tradicional de un solo servidor a una arquitectura moderna en AWS</strong>, documentando cada paso como en una migración de consultoría.<ul class="roadmap"><li>Punto de partida: API en Python con su base de datos en una sola instancia EC2.</li><li>Red: VPC propia en Terraform, con subredes públicas y privadas en dos zonas de disponibilidad.</li><li>Contenedores: imagen Docker en ECR, desplegada en ECS Fargate detrás de un Application Load Balancer.</li><li>Alta disponibilidad: auto scaling, health checks, base de datos privada y pruebas de falla.</li><li>CI/CD: GitHub Actions con OIDC y despliegues sin cortes.</li><li>Observabilidad: dashboard y alarmas en CloudWatch, con Centinela vigilando la nueva infraestructura.</li><li>Informe de migración: antes y después, decisiones de diseño, comparación de costos y runbook.</li></ul>',
+            "proj.wip": "🚧 EN CONSTRUCCIÓN",
+            "proj.wipNote":
+              "⏳ En desarrollo — el repositorio estará disponible pronto.",
+            "exp.site": "sitio en vivo",
+            "proj.p3.desc":
+              "API REST con datos estructurados de <em>The Stormlight Archive</em> de Brandon Sanderson: personajes, lugares, libros y relaciones del canon en JSON. Hecha para practicar diseño REST y modelado de datos relacionales.",
+            "proj.p4.desc":
+              "Aplicación web para gestionar y priorizar listas de lectura. Importa listas de Goodreads o permite agregar libros a mano, y usa comparaciones por pares para encontrar el mejor orden de lectura para cada usuario.",
+            "exp.completed": "● COMPLETADO",
+            "exp.job2.desc":
+              "<strong>Feb 2026 — May 2026</strong> · Remoto · Servicios B2B<ul><li>Rediseñé el frontend del sitio corporativo con HTML semántico, CSS modular y JavaScript nativo.</li><li>Implementé SEO técnico: metaetiquetas, datos estructurados schema.org, Google Search Console y Google Analytics.</li><li>Reduje el tiempo de carga inicial tras auditorías con PageSpeed Insights, optimizando recursos y aplicando lazy loading.</li></ul>",
+            "exp.job1.desc":
+              "<strong>May 2025 — Sep 2025</strong> · Remoto · Salud<ul><li>Desarrollé desde cero el frontend en React de la plataforma de la clínica, para pacientes y personal administrativo.</li><li>Creé un sistema de componentes reutilizables para agregar funciones clínicas sin reescribir la interfaz.</li><li>Desarrollé funciones en Django y consultas en PostgreSQL para historias clínicas y agendamiento.</li></ul>",
+            "contact.title": "★ ¿hablamos? ★",
+            "contact.cvBtn": "↓ descargar hoja de vida",
+            "contact.response":
+              "Respondo en menos de 24 h · Disponible para tiempo completo",
+            "floppy.title": "UNIDAD A:",
+            "floppy.size": "Tamaño",
+            "floppy.sizeVal": "1 página",
+            "floppy.lang": "Idioma",
+            "floppy.action": "[ descargar hv ]",
+            "footer.home": "inicio",
+            "footer.best": "Se ve mejor a 1024×768 en cualquier navegador",
+            "footer.made":
+              "© 2026 Luis Fernando Marín · hecho con ♥ y demasiado café",
+            "calendar.months": [
+              "Enero",
+              "Febrero",
+              "Marzo",
+              "Abril",
+              "Mayo",
+              "Junio",
+              "Julio",
+              "Agosto",
+              "Septiembre",
+              "Octubre",
+              "Noviembre",
+              "Diciembre",
+            ],
+            "calendar.days": ["Do", "Lu", "Ma", "Mi", "Ju", "Vi", "Sá"],
+          },
+        };
 
-<script>
-(function() {
-  const translations = {
-    en: {
-      "nav.profile": "My Profile",
-      "nav.experience": "Experience",
-      "nav.projects": "Projects",
-      "nav.contact": "Contact",
-      "sys.coffee": "Coffee:",
-      "clock.loading": "Loading...",
-      "trash.contains": "Contains",
-      "trash.files": "3 files",
-      "trash.weight": "Total weight",
-      "trash.empty": "[ empty trash ]",
-      "trash.lastEmpty": "Last emptied",
-      "trash.daysAgo": "2 days ago",
-      "sidebar.processes": "PROCESSES",
-      "banner.sub": "computer engineering student · medellín, colombia",
-      "banner.openToWork": "Open to work",
-      "banner.cvBtn": "\ud83d\udcc4 VIEW CV",
-      "construction.text": "Portfolio constantly being updated — new project coming soon",
-      "about.text": "I'm a Computer Engineering student with +2 years working independently on web projects. I like <span class=\"t\">clean code</span>, simple interfaces and solving real problems. I split my time between university and real clients.",
-      "about.name": "name",
-      "about.location": "location",
-      "about.role": "role",
-      "about.status": "status",
-      "about.available": "\u25cf available for projects",
-      "skills.head": "TECHNOLOGIES",
-      "skills.titlebar": "\u2699\ufe0f Technologies",
-      "skills.menuFile": "File",
-      "skills.menuEdit": "Edit",
-      "skills.menuView": "View",
-      "skills.menuHelp": "Help",
-      "skills.running": "\u25cf Running",
-      "skills.installed": "\u25cf Installed",
-      "skills.lastToday": "Last used: today",
-      "skills.lastWeek": "Last used: this week",
-      "skills.lastYesterday": "Last used: yesterday",
-      "skills.statusCount": "Installed programs: 7",
-      "skills.statusReady": "Ready",
-      "exp.completed": "\u25cf COMPLETED",
-      "exp.job1.desc": "Unidental \u00b7 <strong>May 2025 \u2014 September 2025</strong><br>Developed the frontend for the Unidental web platform using React, building user interfaces, reusable components and interaction flows. Supported the backend by developing specific functions in Django and structuring PostgreSQL queries. Remote team participation, delivering features in weekly iterations.",
-      "exp.job2.desc": "CAMER \u00b7 <strong>February 2026 \u2014 May 2026</strong><br>Redesigned and optimized the CAMER website focused on SEO positioning. Implemented semantic HTML structure, meta tags, structured data (schema.org) and Google tools configuration. Made performance, accessibility and responsive design adjustments that directly impacted the site's search engine visibility.",
-      "proj.p1.desc": "Production platform for managing and digitizing export process documents. Allows scanning physical documents via OCR (Google Cloud Vision) to streamline storage and search. Organizes documents by shipments, controls expiration dates, limits and regulatory requirements in a single centralized system.",
-      "proj.p2.desc": "REST API with structured data from Brandon Sanderson's The Stormlight Archive saga. Exposes endpoints for characters, places, books and canon relationships via JSON serialization. Designed as practice for REST architecture and relational data modeling.",
-      "proj.p3.desc": "Web platform for managing and prioritizing reading lists. Allows importing to-read lists from Goodreads or adding books manually. Includes a pairwise comparison system to determine the optimal reading order based on user preferences.",
-      "contact.title": "\u2605 let's talk! \u2605",
-      "contact.cvBtn": "\u2193 download cv",
-      "contact.response": "I reply in <24h \u00b7 Available for full-time",
-      "footer.home": "home",
-      "footer.made": "\u00a9 2026 \u00b7 made with \u2665 and too much coffee",
-      "calendar.months": ["January","February","March","April","May","June","July","August","September","October","November","December"],
-      "calendar.days": ["Su","Mo","Tu","We","Th","Fr","Sa"]
-    },
-    es: {
-      "nav.profile": "Mi Perfil",
-      "nav.experience": "Experiencia",
-      "nav.projects": "Proyectos",
-      "nav.contact": "Contacto",
-      "sys.coffee": "Caf\u00e9:",
-      "clock.loading": "Cargando...",
-      "trash.contains": "Contiene",
-      "trash.files": "3 archivos",
-      "trash.weight": "Peso total",
-      "trash.empty": "[ vaciar papelera ]",
-      "trash.lastEmpty": "\u00daltimo vaciado",
-      "trash.daysAgo": "hace 2 d\u00edas",
-      "sidebar.processes": "PROCESOS",
-      "banner.sub": "estudiante de ing. inform\u00e1tica \u00b7 medell\u00edn, colombia",
-      "banner.openToWork": "Open to work",
-      "banner.cvBtn": "\ud83d\udcc4 VER CV",
-      "construction.text": "Portafolio en constante actualizaci\u00f3n \u2014 nuevo proyecto pr\u00f3ximamente",
-      "about.text": "Soy estudiante de Ingenier\u00eda Inform\u00e1tica con +2 a\u00f1os trabajando de forma independiente en proyectos web. Me gusta el <span class=\"t\">c\u00f3digo limpio</span>, las interfaces simples y resolver problemas reales. Divido mi tiempo entre la universidad y clientes reales.",
-      "about.name": "nombre",
-      "about.location": "ubicaci\u00f3n",
-      "about.role": "rol",
-      "about.status": "estado",
-      "about.available": "\u25cf disponible para proyectos",
-      "skills.head": "TECNOLOGIAS",
-      "skills.titlebar": "\u2699\ufe0f Tecnolog\u00edas",
-      "skills.menuFile": "Archivo",
-      "skills.menuEdit": "Editar",
-      "skills.menuView": "Ver",
-      "skills.menuHelp": "Ayuda",
-      "skills.running": "\u25cf En ejecuci\u00f3n",
-      "skills.installed": "\u25cf Instalado",
-      "skills.lastToday": "\u00daltimo uso: hoy",
-      "skills.lastWeek": "\u00daltimo uso: esta semana",
-      "skills.lastYesterday": "\u00daltimo uso: ayer",
-      "skills.statusCount": "Programas instalados: 7",
-      "skills.statusReady": "Listo",
-      "exp.completed": "\u25cf COMPLETADO",
-      "exp.job1.desc": "Unidental \u00b7 <strong>Mayo 2025 \u2014 Septiembre 2025</strong><br>Desarroll\u00e9 el frontend de la plataforma web de Unidental utilizando React, construyendo interfaces de usuario, componentes reutilizables y flujos de interacci\u00f3n. Apoy\u00e9 el backend desarrollando funciones espec\u00edficas en Django y estructurando consultas en PostgreSQL. Participaci\u00f3n remota en equipo, entregando funcionalidades en iteraciones semanales.",
-      "exp.job2.desc": "CAMER \u00b7 <strong>Febrero 2026 \u2014 Mayo 2026</strong><br>Redise\u00f1\u00e9 y optimic\u00e9 el sitio web de CAMER enfocado en posicionamiento SEO. Implement\u00e9 estructura sem\u00e1ntica de HTML, meta tags, datos estructurados (schema.org) y configuraci\u00f3n de herramientas de Google. Realic\u00e9 ajustes de rendimiento, accesibilidad y responsive design que impactaron directamente en la visibilidad del sitio en buscadores.",
-      "proj.p1.desc": "Plataforma en producci\u00f3n para gesti\u00f3n y digitalizaci\u00f3n de documentos de procesos de exportaci\u00f3n. Permite escanear documentos f\u00edsicos mediante OCR (Google Cloud Vision) para agilizar almacenaje y b\u00fasqueda. Organiza documentos por embarques, controla fechas de vencimiento, l\u00edmites y requisitos regulatorios en un \u00fanico sistema centralizado.",
-      "proj.p2.desc": "API REST con datos estructurados de la saga The Stormlight Archive de Brandon Sanderson. Expone endpoints de personajes, lugares, libros y relaciones canon mediante serializaci\u00f3n JSON. Dise\u00f1ada como pr\u00e1ctica de arquitectura REST y modelado de datos relacionales.",
-      "proj.p3.desc": "Plataforma web para gesti\u00f3n y priorizaci\u00f3n de listas de lectura. Permite importar listas to-read desde Goodreads o agregar libros manualmente. Incluye un sistema de comparaci\u00f3n por pares para determinar el orden \u00f3ptimo de lectura seg\u00fan preferencias del usuario.",
-      "contact.title": "\u2605 \u00bfhablamos? \u2605",
-      "contact.cvBtn": "\u2193 descargar cv",
-      "contact.response": "Respondo en <24h \u00b7 Disponible para full-time",
-      "footer.home": "inicio",
-      "footer.made": "\u00a9 2026 \u00b7 hecho con \u2665 y demasiado caf\u00e9",
-      "calendar.months": ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"],
-      "calendar.days": ["Do","Lu","Ma","Mi","Ju","Vi","S\u00e1"]
-    }
-  };
+        // localStorage can throw in some privacy modes
+        function load(key) {
+          try {
+            return localStorage.getItem(key);
+          } catch (e) {
+            return null;
+          }
+        }
+        function save(key, val) {
+          try {
+            localStorage.setItem(key, val);
+          } catch (e) {}
+        }
 
-  let currentLang = localStorage.getItem('lang') || 'en';
+        let currentLang =
+          load("lang") ||
+          ((navigator.language || "en").startsWith("es") ? "es" : "en");
 
-  function setLanguage(lang) {
-    currentLang = lang;
-    localStorage.setItem('lang', lang);
-    document.documentElement.lang = lang;
-    const t = translations[lang];
+        function setLanguage(lang) {
+          currentLang = lang;
+          save("lang", lang);
+          document.documentElement.lang = lang;
+          const t = translations[lang];
 
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (t[key] !== undefined) el.textContent = t[key];
-    });
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.getAttribute("data-i18n");
+            if (t[key] !== undefined) el.textContent = t[key];
+          });
+          document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+            const key = el.getAttribute("data-i18n-html");
+            if (t[key] !== undefined) el.innerHTML = t[key];
+          });
 
-    document.querySelectorAll('[data-i18n-html]').forEach(el => {
-      const key = el.getAttribute('data-i18n-html');
-      if (t[key] !== undefined) el.innerHTML = t[key];
-    });
+          // Point every CV link to the right language
+          document
+            .querySelectorAll(".cv-link")
+            .forEach((a) => a.setAttribute("href", CV_FILES[lang]));
+          // Download links save the file with the candidate's name
+          document
+            .querySelectorAll(".cv-download")
+            .forEach((a) => a.setAttribute("download", CV_FILES[lang]));
+          const floppyLang = document.getElementById("floppyLang");
+          if (floppyLang) floppyLang.textContent = lang.toUpperCase();
 
-    const sw = document.getElementById('langSwitch');
-    if (sw) sw.checked = (lang === 'es');
+          const sw = document.getElementById("langSwitch");
+          if (sw) sw.checked = lang === "es";
 
-    updateClock();
-    renderCalendar();
-  }
+          updateClock();
+          renderCalendar();
+        }
 
-  const langSwitch = document.getElementById('langSwitch');
-  if (langSwitch) {
-    langSwitch.addEventListener('change', () => {
-      setLanguage(langSwitch.checked ? 'es' : 'en');
-    });
-  }
+        document
+          .getElementById("langSwitch")
+          .addEventListener("change", (e) => {
+            setLanguage(e.target.checked ? "es" : "en");
+          });
 
-  const quotes = [
-    { quote: '"First solve the problem. Then write the code."', author: '\u2014 Kent Beck' },
-    { quote: '"The code you can\'t read, you can\'t maintain."', author: '\u2014 Martin Fowler' },
-    { quote: '"Document it or you didn\'t do it."', author: '\u2014 Anonymous' },
-    { quote: '"The best features start as bugs."', author: '\u2014 Someone' },
-    { quote: '"Make it work, make it right, make it fast."', author: '\u2014 Kent Beck' }
-  ];
-  let currentQuote = 0;
-  const stickyQuote = document.getElementById('stickyQuote');
-  const stickyAuthor = document.getElementById('stickyAuthor');
-  const stickyQuoteRight = document.getElementById('stickyQuoteRight');
-  const stickyAuthorRight = document.getElementById('stickyAuthorRight');
-  function rotateQuote() {
-    currentQuote = (currentQuote + 1) % quotes.length;
-    const q = quotes[currentQuote];
-    stickyQuote.style.opacity = 0;
-    stickyAuthor.style.opacity = 0;
-    setTimeout(() => {
-      stickyQuote.textContent = q.quote;
-      stickyAuthor.textContent = q.author;
-      stickyQuote.style.opacity = 1;
-      stickyAuthor.style.opacity = 1;
-    }, 300);
-    if (stickyQuoteRight && stickyAuthorRight) {
-      stickyQuoteRight.textContent = q.quote;
-      stickyAuthorRight.textContent = q.author;
-    }
-  }
-  setInterval(rotateQuote, 10000);
-  function getBrowser() { var ua = navigator.userAgent; if (ua.indexOf("Firefox") != -1) return "Firefox"; if (ua.indexOf("Edg/") != -1) return "Edge"; if (ua.indexOf("Chrome") != -1) return "Chrome"; if (ua.indexOf("Safari") != -1) return "Safari"; return "Unknown"; } var osEl = document.getElementById("osDisplay"); if (osEl) osEl.textContent = getBrowser();
-  function updateClock() {
-    const now = new Date();
-    const hours = String(now.getHours()).padStart(2, '0');
-    const minutes = String(now.getMinutes()).padStart(2, '0');
-    const seconds = String(now.getSeconds()).padStart(2, '0');
-    document.getElementById('clockTime').textContent = hours + ':' + minutes + ':' + seconds;
-    const locale = currentLang === 'es' ? 'es-ES' : 'en-US';
-    const options = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
-    document.getElementById('clockDate').textContent = now.toLocaleDateString(locale, options);
-  }
-  updateClock();
-  setInterval(updateClock, 1000);
-  function renderCalendar() {
-    const now = new Date();
-    const year = now.getFullYear();
-    const month = now.getMonth();
-    const t = translations[currentLang];
-    const monthNames = t['calendar.months'];
-    const dayNames = t['calendar.days'];
-    document.getElementById('calendarMonth').textContent = monthNames[month] + ' ' + year;
-    const firstDay = new Date(year, month, 1).getDay();
-    const daysInMonth = new Date(year, month + 1, 0).getDate();
-    const daysInPrevMonth = new Date(year, month, 0).getDate();
-    let html = '';
-    dayNames.forEach(d => { html += '<div class="calendar-day-name">' + d + '</div>'; });
-    for (let i = 0; i < firstDay; i++) { html += '<div class="calendar-day empty">' + (daysInPrevMonth - firstDay + i + 1) + '</div>'; }
-    for (let i = 1; i <= daysInMonth; i++) {
-      const isToday = i === now.getDate() ? ' today' : '';
-      html += '<div class="calendar-day' + isToday + '">' + i + '</div>';
-    }
-    const remaining = 42 - (firstDay + daysInMonth);
-    for (let i = 1; i <= remaining; i++) { html += '<div class="calendar-day empty">' + i + '</div>'; }
-    document.getElementById('calendarGrid').innerHTML = html;
-  }
-  renderCalendar();
-  document.querySelectorAll('.desktop-icon').forEach(icon => {
-    icon.addEventListener('click', () => {
-      const target = icon.dataset.target;
-      const url = icon.dataset.url;
-      if (url) { window.open(url, '_blank'); }
-      else if (target) {
-        const el = document.getElementById(target);
-        if (el) el.scrollIntoView({ behavior: 'smooth' });
-      }
-    });
-  });
-  const mobileNavToggle = document.getElementById('mobileNavToggle');
-  if (mobileNavToggle) {
-    const sidebarMobile = document.getElementById('sidebarMobile');
-    const sidebarMobileClose = document.getElementById('sidebarMobileClose');
-    mobileNavToggle.addEventListener('click', () => { sidebarMobile.classList.add('open'); });
-    sidebarMobileClose.addEventListener('click', () => { sidebarMobile.classList.remove('open'); });
-  }
-  const trashPixelD   = document.getElementById('trashPixelDesktop');
-  const trashPixelM   = document.getElementById('trashPixelMobile');
+        // Sticky note quotes
+        const quotes = [
+          {
+            quote: '"Everything fails, all the time."',
+            author: "— Werner Vogels",
+          },
+          {
+            quote: '"Make it work, make it right, make it fast."',
+            author: "— Kent Beck",
+          },
+          {
+            quote: '"First, solve the problem. Then, write the code."',
+            author: "— John Johnson",
+          },
+          {
+            quote: '"Simplicity is prerequisite for reliability."',
+            author: "— Edsger W. Dijkstra",
+          },
+        ];
+        let currentQuote = 0;
+        const stickyQuote = document.getElementById("stickyQuote");
+        const stickyAuthor = document.getElementById("stickyAuthor");
+        setInterval(() => {
+          currentQuote = (currentQuote + 1) % quotes.length;
+          stickyQuote.style.opacity = 0;
+          stickyAuthor.style.opacity = 0;
+          setTimeout(() => {
+            stickyQuote.textContent = quotes[currentQuote].quote;
+            stickyAuthor.textContent = quotes[currentQuote].author;
+            stickyQuote.style.opacity = 1;
+            stickyAuthor.style.opacity = 1;
+          }, 300);
+        }, 10000);
 
-  const allTrashWidgets = [trashPixelD, trashPixelM];
+        // Browser detection for the SYS INFO widget
+        (function () {
+          const ua = navigator.userAgent;
+          let b = "Netscape?";
+          if (ua.includes("Firefox")) b = "Firefox";
+          else if (ua.includes("Edg/")) b = "Edge";
+          else if (ua.includes("Chrome")) b = "Chrome";
+          else if (ua.includes("Safari")) b = "Safari";
+          document.getElementById("browserDisplay").textContent = b;
+        })();
 
-  function handleDragOver(e) { e.preventDefault(); this.classList.add('drag-over'); }
-  function handleDragLeave() { this.classList.remove('drag-over'); }
-  function handleDrop(e) {
-    e.preventDefault();
-    this.classList.remove('drag-over');
-    const link = document.getElementById('cvLink');
-    if (link) link.click();
-  }
+        // Clock
+        function updateClock() {
+          const now = new Date();
+          const pad = (n) => String(n).padStart(2, "0");
+          document.getElementById("clockTime").textContent =
+            pad(now.getHours()) +
+            ":" +
+            pad(now.getMinutes()) +
+            ":" +
+            pad(now.getSeconds());
+          const locale = currentLang === "es" ? "es-CO" : "en-US";
+          document.getElementById("clockDate").textContent =
+            now.toLocaleDateString(locale, {
+              weekday: "short",
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+            });
+        }
+        setInterval(updateClock, 1000);
 
-  allTrashWidgets.forEach(trash => {
-    if (trash) {
-      trash.addEventListener('dragover', handleDragOver);
-      trash.addEventListener('dragleave', handleDragLeave);
-      trash.addEventListener('drop', handleDrop);
-      trash.addEventListener('click', () => {
-        const link = document.getElementById('cvLink');
-        if (link) link.click();
-      });
-    }
-  });
-  const cvLink = document.getElementById('cvLink');
-  if (cvLink) {
-    cvLink.setAttribute('draggable', 'true');
-    cvLink.addEventListener('dragstart', (e) => { e.dataTransfer.setData('text/plain', 'cv'); });
-  }
-  const cvLinkBanner = document.getElementById('cvLinkBanner');
-  if (cvLinkBanner) {
-    cvLinkBanner.setAttribute('draggable', 'true');
-    cvLinkBanner.addEventListener('dragstart', (e) => { e.dataTransfer.setData('text/plain', 'cv'); });
-  }
+        // Calendar
+        function renderCalendar() {
+          const now = new Date();
+          const year = now.getFullYear();
+          const month = now.getMonth();
+          const t = translations[currentLang];
+          document.getElementById("calendarMonth").textContent =
+            t["calendar.months"][month] + " " + year;
+          const firstDay = new Date(year, month, 1).getDay();
+          const daysInMonth = new Date(year, month + 1, 0).getDate();
+          let html = "";
+          t["calendar.days"].forEach((d) => {
+            html += '<div class="calendar-day-name">' + d + "</div>";
+          });
+          for (let i = 0; i < firstDay; i++)
+            html += '<div class="calendar-day empty"></div>';
+          for (let i = 1; i <= daysInMonth; i++) {
+            html +=
+              '<div class="calendar-day' +
+              (i === now.getDate() ? " today" : "") +
+              '">' +
+              i +
+              "</div>";
+          }
+          document.getElementById("calendarGrid").innerHTML = html;
+        }
 
-  setLanguage(currentLang);
+        // Mobile menu
+        const toggle = document.getElementById("mobileNavToggle");
+        const menu = document.getElementById("sidebarMobile");
+        function closeMenu() {
+          menu.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+        toggle.addEventListener("click", () => {
+          menu.classList.add("open");
+          toggle.setAttribute("aria-expanded", "true");
+        });
+        document
+          .getElementById("sidebarMobileClose")
+          .addEventListener("click", closeMenu);
+        menu
+          .querySelectorAll("a")
+          .forEach((a) => a.addEventListener("click", closeMenu));
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") closeMenu();
+        });
 
-  })();
-</script>
-
-</body>
+        setLanguage(currentLang);
+      })();
+    </script>
+  </body>
 </html>
